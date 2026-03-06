@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SealLaw | AES Architecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">SealLaw</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="encrypt.html">Secure Document</a></li>
+                <li><a href="aes.html" class="active">AES Encryption</a></li>
+                <li><a href="about.html">About Project</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>AES-128 Encryption Architecture</h1>
+            <p>Hardware Implementation Pipeline</p>
+        </div>
+    </header>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="pipeline-diagram">
+                <div class="step">Plaintext</div>
+                <div class="arrow">↓</div>
+                <div class="step">SubBytes</div>
+                <div class="arrow">↓</div>
+                <div class="step">ShiftRows</div>
+                <div class="arrow">↓</div>
+                <div class="step">MixColumns</div>
+                <div class="arrow">↓</div>
+                <div class="step">AddRoundKey</div>
+                <div class="arrow">↓</div>
+                <div class="step">Ciphertext</div>
+            </div>
+
+            <div class="text-block">
+                <h3>The AES-128 Process</h3>
+                <p>The Advanced Encryption Standard (AES) operates on a 128-bit block size. In this hardware implementation, the data passes through 10 rounds of transformation.</p>
+                <ul>
+                    <li><strong>SubBytes:</strong> Non-linear substitution step using an S-box.</li>
+                    <li><strong>ShiftRows:</strong> Cyclically shifting the rows of the state.</li>
+                    <li><strong>MixColumns:</strong> Mixing the columns of the state.</li>
+                    <li><strong>AddRoundKey:</strong> XORing the state with the round key.</li>
+                </ul>
+            </div>
+
+            <div class="verilog-block">
+                <h3>Verilog Implementation</h3>
+                <p>The encryption engine is modularized in Verilog HDL for synthesis on Xilinx FPGAs.</p>
+                <div class="module-grid">
+                    <div class="module-tag">SubBytes Module</div>
+                    <div class="module-tag">ShiftRows Module</div>
+                    <div class="module-tag">MixColumns Module</div>
+                    <div class="module-tag">Key Expansion Module</div>
+                    <div class="module-tag">Round Controller</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">SealLaw Prototype</p>
+            <p class="footer-sub">Secure Legal Document Protection using AES-128 Encryption</p>
+            <p class="footer-final">Final Year Engineering Project</p>
+        </div>
+    </footer>
+
+</body>
+</html>

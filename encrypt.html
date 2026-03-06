@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SealLaw | Encrypt Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">SealLaw</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="encrypt.html" class="active">Secure Document</a></li>
+                <li><a href="aes.html">AES Encryption</a></li>
+                <li><a href="about.html">About Project</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 800px; margin-top: 50px;">
+        <div class="encryption-container">
+            <h2>Secure Document Encryption</h2>
+            <p>Enter your legal text below to generate a hardware-secured hash.</p>
+            
+            <div class="input-wrapper">
+                <textarea id="inputText" rows="6" placeholder="Paste legal document text here..."></textarea>
+                <button id="encryptBtn">Encrypt</button>
+            </div>
+
+            <div class="result-card" id="resultCard" style="display: none;">
+                <h3>Encrypted Output</h3>
+                <div class="ciphertext-box">
+                    <span id="ciphertextOutput">...</span>
+                </div>
+                <p class="result-note">
+                    Generated via AES-128 Hardware Engine (Verilog/Vivado).
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">SealLaw Prototype</p>
+            <p class="footer-sub">Secure Legal Document Protection using AES-128 Encryption</p>
+            <p class="footer-final">Final Year Engineering Project</p>
+        </div>
+    </footer>
+
+    <script src="js/encrypt.js"></script>
+</body>
+</html>
